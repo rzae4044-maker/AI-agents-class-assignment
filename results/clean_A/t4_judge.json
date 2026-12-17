@@ -1,0 +1,11 @@
+{
+  "score": 5,
+  "meaning_preserved": true,
+  "names_ok": true,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": false,
+  "cosine_sim": 0.9840294718742371,
+  "levenshtein_sim": 0.8860759493670887,
+  "reason": "All meaning, names, dates, numbers, and negations are accurately preserved with only minor lexical variations."
+}

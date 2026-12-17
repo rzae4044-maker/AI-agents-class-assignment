@@ -1,0 +1,11 @@
+{
+  "score": 5,
+  "meaning_preserved": true,
+  "names_ok": true,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": false,
+  "cosine_sim": 0.9693576693534851,
+  "levenshtein_sim": 0.797945205479452,
+  "reason": "Full meaning, proper names, numbers, dates, and polarity preserved with only minor synonymous phrasing shifts (e.g., Statistical Office to Bureau of Statistics)."
+}

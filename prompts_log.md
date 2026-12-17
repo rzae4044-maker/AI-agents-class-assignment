@@ -98,3 +98,29 @@ Each file must contain a concise prompt body instructing the translator to:
 
 Show me the contents of the three files.
 ~~~
+
+## Step 9a (2026-12-17 19:28:51)
+
+~~~text
+Run the blind translation loop (clean separate contexts per hop: EN -> FR -> HE -> EN; never pass the original English to FR->HE or HE->EN) on texts\t1.txt, texts\t2.txt, texts\t3.txt, and texts\t4.txt with NO noise:
+1. First run using versions\A\translator-*.md.
+2. Then run using versions\B\translator-*.md.
+For each (text, version) pair, run an independent QA judge in a clean context using versions\judge.md (which runs uv run judge_tools.py ORIGINAL FINAL and returns JSON).
+Save all intermediate loop outputs and judge JSON results under results\ (e.g., results\clean_A.json, results\clean_B.json or organized markdown/JSON files) and print a summary comparison table showing text, version, score, meaning_preserved, negation_ok, numbers_ok, names_ok, cosine_sim, levenshtein_sim, and reason.
+~~~
+
+## Step 9a-A (2026-12-17 19:42:42)
+
+~~~text
+Run the blind translation loop (clean separate contexts per hop: EN -> FR -> HE -> EN; never pass the original English to FR->HE or HE->EN) on texts\t1.txt, texts\t2.txt, texts\t3.txt, and texts\t4.txt with NO noise using ONLY versions\A\translator-*.md.
+For each text, run an independent QA judge in a clean context using versions\judge.md (which runs uv run judge_tools.py ORIGINAL FINAL and returns JSON).
+Save the outputs under results\clean_A\ (intermediate steps + judge JSON) and print a summary table for Version A.
+~~~
+
+## Step 9a-B (2026-12-17 20:04:15)
+
+~~~text
+Run the blind translation loop (clean separate contexts per hop: EN -> FR -> HE -> EN; never pass the original English to FR->HE or HE->EN) on texts\t1.txt, texts\t2.txt, texts\t3.txt, and texts\t4.txt with NO noise using ONLY versions\B\translator-*.md.
+For each text, run an independent QA judge in a clean context using versions\judge.md (which runs uv run judge_tools.py ORIGINAL FINAL and returns JSON).
+Save the outputs under results\clean_B\ (intermediate steps + judge JSON) and print a summary table for Version B.
+~~~

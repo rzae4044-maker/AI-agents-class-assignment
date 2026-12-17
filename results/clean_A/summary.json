@@ -1,0 +1,50 @@
+{
+  "version": "A",
+  "noise": "none",
+  "results": {
+    "t1": {
+      "score": 5,
+      "meaning_preserved": true,
+      "names_ok": true,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": false,
+      "cosine_sim": 0.9892779588699341,
+      "levenshtein_sim": 0.9126506024096386,
+      "reason": "Full meaning, all names (Huber-type M-estimation, Monte Carlo), numbers (four, two, 95, 14), and negation ('without imposing') are accurately preserved with no invented content."
+    },
+    "t2": {
+      "score": 5,
+      "meaning_preserved": true,
+      "names_ok": true,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": false,
+      "cosine_sim": 0.9693576693534851,
+      "levenshtein_sim": 0.797945205479452,
+      "reason": "Full meaning, proper names, numbers, dates, and polarity preserved with only minor synonymous phrasing shifts (e.g., Statistical Office to Bureau of Statistics)."
+    },
+    "t3": {
+      "score": 5,
+      "meaning_preserved": true,
+      "names_ok": true,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": false,
+      "cosine_sim": 0.8725615739822388,
+      "levenshtein_sim": 0.6943907156673115,
+      "reason": "All meaning, idioms, negations, and quantities are accurately preserved with no invented details."
+    },
+    "t4": {
+      "score": 5,
+      "meaning_preserved": true,
+      "names_ok": true,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": false,
+      "cosine_sim": 0.9840294718742371,
+      "levenshtein_sim": 0.8860759493670887,
+      "reason": "All meaning, names, dates, numbers, and negations are accurately preserved with only minor lexical variations."
+    }
+  }
+}
