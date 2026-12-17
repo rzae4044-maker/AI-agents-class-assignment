@@ -55,3 +55,17 @@ Same seed -> same output. Keep punctuation.
 CLI: uv run noise.py FILE --type char|word --level 0.2 --seed 42
 Demo on texts\t4.txt: print char 20%, char 40%, word 20%, word 40%.
 ~~~
+
+## Step 6 (2026-12-17 18:55:58)
+
+~~~text
+Write judge_tools.py (max 150 lines, UTF-8). Put dependencies in an inline "# /// script" block (sentence-transformers, rapidfuzz) so "uv run" works.
+- levenshtein_sim(a, b): 1 - distance / max(len)
+- cosine_sim(a, b): embeddings from paraphrase-multilingual-MiniLM-L12-v2, normalized, dot product. cosine_dist = 1 - cosine_sim.
+CLI: uv run judge_tools.py FILE_A FILE_B -> prints JSON {levenshtein_sim, cosine_sim, cosine_dist}
+Test it on:
+ORIG = "Dr. Cohen did not approve the budget for 2025, because the report arrived late."
+R1 = "Dr. Cohen did not approve the 2025 budget because the report came late."
+R3 = "Dr. Kahn approved the budget for 2025, although the report arrived late."
+Print a table comparing ORIG vs R1 and ORIG vs R3.
+~~~
