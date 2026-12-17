@@ -81,3 +81,20 @@ You are an independent QA judge. You never translate and never see the middle st
 Reply ONLY with JSON: {"score": 1-5, "meaning_preserved": true|false, "names_ok": true|false, "numbers_ok": true|false, "negation_ok": true|false, "invented": true|false, "cosine_sim": float, "levenshtein_sim": float, "reason": "one line"}
 Test this judge (in a clean context) on ORIG vs R3 from step 6.
 ~~~
+
+## Step 8 (2026-12-17 19:25:40)
+
+~~~text
+Create improved translator prompt files in versions\B\:
+- versions\B\translator-fr.md (English -> French)
+- versions\B\translator-he.md (French -> Hebrew)
+- versions\B\translator-en.md (Hebrew -> English)
+
+Each file must contain a concise prompt body instructing the translator to:
+1. Translate accurately from the source language to the target language.
+2. Preserve all numbers, dates, proper names, and negations ("not", "never", "did not", etc.) without altering polarity or dropping facts.
+3. Keep domain terminology (in statistics) accurate and consistent, and do not invent or omit information.
+4. Output ONLY the translation with no extra commentary.
+
+Show me the contents of the three files.
+~~~
