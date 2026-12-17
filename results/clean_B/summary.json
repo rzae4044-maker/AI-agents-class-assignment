@@ -1,0 +1,58 @@
+﻿[
+    {
+        "text":  "t1",
+        "version":  "B",
+        "condition":  "clean",
+        "score":  5,
+        "meaning_preserved":  true,
+        "names_ok":  true,
+        "numbers_ok":  true,
+        "negation_ok":  true,
+        "invented":  false,
+        "cosine_sim":  0.98872029781341553,
+        "levenshtein_sim":  0.87851851851851848,
+        "reason":  "Preserves full statistical meaning, bootstrap and Huber M-estimation terms, numbers, and negation with minor wording shifts."
+    },
+    {
+        "text":  "t2",
+        "version":  "B",
+        "condition":  "clean",
+        "score":  5,
+        "meaning_preserved":  true,
+        "names_ok":  true,
+        "numbers_ok":  true,
+        "negation_ok":  true,
+        "invented":  false,
+        "cosine_sim":  0.96495819091796875,
+        "levenshtein_sim":  0.83132530120481929,
+        "reason":  "Preserves meaning, Nadia Lindholm, Monday, 18 panels, and 0.4 percentage points while shifting agency/estimator phrasing slightly."
+    },
+    {
+        "text":  "t3",
+        "version":  "B",
+        "condition":  "clean",
+        "score":  5,
+        "meaning_preserved":  true,
+        "names_ok":  true,
+        "numbers_ok":  true,
+        "negation_ok":  true,
+        "invented":  false,
+        "cosine_sim":  0.88367640972137451,
+        "levenshtein_sim":  0.778672032193159,
+        "reason":  "Preserves full meaning, idioms, negations, and p-value/variance references while adapting colloquial phrasing naturally."
+    },
+    {
+        "text":  "t4",
+        "version":  "B",
+        "condition":  "clean",
+        "score":  5,
+        "meaning_preserved":  true,
+        "names_ok":  true,
+        "numbers_ok":  true,
+        "negation_ok":  true,
+        "invented":  false,
+        "cosine_sim":  0.97714370489120483,
+        "levenshtein_sim":  0.90143737166324434,
+        "reason":  "Preserves March 19, 2025, both researchers, Veridian Research Registry, 640, 27 percent, 3 percent, and negations accurately."
+    }
+]

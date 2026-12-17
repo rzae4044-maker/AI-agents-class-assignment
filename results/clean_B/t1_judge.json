@@ -1,0 +1,11 @@
+﻿{
+    "levenshtein_sim":  0.87851851851851848,
+    "numbers_ok":  true,
+    "reason":  "Preserves full statistical meaning, bootstrap and Huber M-estimation terms, numbers, and negation with minor wording shifts.",
+    "negation_ok":  true,
+    "names_ok":  true,
+    "invented":  false,
+    "score":  5,
+    "meaning_preserved":  true,
+    "cosine_sim":  0.98872029781341553
+}

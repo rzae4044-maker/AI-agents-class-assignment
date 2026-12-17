@@ -1,0 +1,11 @@
+﻿{
+    "levenshtein_sim":  0.778672032193159,
+    "numbers_ok":  true,
+    "reason":  "Preserves full meaning, idioms, negations, and p-value/variance references while adapting colloquial phrasing naturally.",
+    "negation_ok":  true,
+    "names_ok":  true,
+    "invented":  false,
+    "score":  5,
+    "meaning_preserved":  true,
+    "cosine_sim":  0.88367640972137451
+}

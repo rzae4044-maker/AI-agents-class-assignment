@@ -1,0 +1,11 @@
+﻿{
+    "levenshtein_sim":  0.83132530120481929,
+    "numbers_ok":  true,
+    "reason":  "Preserves meaning, Nadia Lindholm, Monday, 18 panels, and 0.4 percentage points while shifting agency/estimator phrasing slightly.",
+    "negation_ok":  true,
+    "names_ok":  true,
+    "invented":  false,
+    "score":  5,
+    "meaning_preserved":  true,
+    "cosine_sim":  0.96495819091796875
+}

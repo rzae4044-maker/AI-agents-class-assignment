@@ -1,0 +1,11 @@
+﻿{
+    "levenshtein_sim":  0.90143737166324434,
+    "numbers_ok":  true,
+    "reason":  "Preserves March 19, 2025, both researchers, Veridian Research Registry, 640, 27 percent, 3 percent, and negations accurately.",
+    "negation_ok":  true,
+    "names_ok":  true,
+    "invented":  false,
+    "score":  5,
+    "meaning_preserved":  true,
+    "cosine_sim":  0.97714370489120483
+}
