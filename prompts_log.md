@@ -25,3 +25,22 @@ Each file must contain the prompt body ONLY, ONE line (version A):
 "Translate the text you receive from X to Y. Output only the translation."
 Show me the contents of the three files.
 ~~~
+
+## Step 4a (2026-12-17 18:03:37)
+
+~~~text
+Run the translation loop on texts\t1.txt using clean separate contexts (one separate call per step):
+1. translate English -> French using versions\A\translator-fr.md
+2. give ONLY the French output to versions\A\translator-he.md (-> Hebrew)
+3. give ONLY the Hebrew output to versions\A\translator-en.md (-> English)
+Never show the original English to the French->Hebrew or Hebrew->English step.
+Save runs\t1-loop.md with 4 sections: original, French, Hebrew, final English (blind).
+~~~
+
+## Step 4b (2026-12-17 18:07:16)
+
+~~~text
+Now translate the Hebrew version back to English YOURSELF, in this same session.
+Append it to runs\t1-loop.md as "final English (same session)".
+Then list every difference between the two finals and the original.
+~~~
