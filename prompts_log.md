@@ -13,3 +13,15 @@ Write 4 short English texts, 60-100 words each, into texts\t1.txt ... texts\t4.t
 Use fictitious names only. No real private data.
 Then print a table: file, genre, word count, and the names/numbers/negations each text contains.
 ~~~
+
+## Step 3 (2026-12-17 18:00:57)
+
+~~~text
+Create three translator prompt files in versions\A\:
+- translator-fr.md (English -> French)
+- translator-he.md (French -> Hebrew)
+- translator-en.md (Hebrew -> English)
+Each file must contain the prompt body ONLY, ONE line (version A):
+"Translate the text you receive from X to Y. Output only the translation."
+Show me the contents of the three files.
+~~~
