@@ -1,0 +1,11 @@
+{
+  "score": 5,
+  "meaning_preserved": true,
+  "names_ok": true,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": false,
+  "cosine_sim": 0.797263503074646,
+  "levenshtein_sim": 0.6619718309859155,
+  "reason": "Core meaning, negations, and numbers are preserved; idioms are accurately paraphrased with only minor shifts such as omitting 'raw'."
+}

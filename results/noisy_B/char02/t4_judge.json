@@ -1,0 +1,11 @@
+{
+  "score": 4,
+  "meaning_preserved": true,
+  "names_ok": false,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": false,
+  "cosine_sim": 0.928766131401062,
+  "levenshtein_sim": 0.8675213675213675,
+  "reason": "Meaning, numbers, dates, and negations are preserved, but proper names and registry name are corrupted (rtin Castellno, Clsie wkahahsi, Veriian)."
+}

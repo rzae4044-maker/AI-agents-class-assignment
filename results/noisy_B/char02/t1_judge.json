@@ -1,0 +1,11 @@
+{
+  "score": 5,
+  "meaning_preserved": true,
+  "names_ok": true,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": false,
+  "cosine_sim": 0.9873781204223633,
+  "levenshtein_sim": 0.8554396423248882,
+  "reason": "Full meaning, names (Huber-type, Monte Carlo), numbers (four, two, 95%, 14%), and negations are preserved accurately with only minor stylistic variations."
+}

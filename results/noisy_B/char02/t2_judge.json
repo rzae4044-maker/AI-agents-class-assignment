@@ -1,0 +1,11 @@
+{
+  "score": 5,
+  "meaning_preserved": true,
+  "names_ok": true,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": false,
+  "cosine_sim": 0.9639146327972412,
+  "levenshtein_sim": 0.827054794520548,
+  "reason": "Full meaning, names (Clearwater, Dr. Nadia Lindholm), dates (Monday, next quarter), and numbers (0.4, 18) are accurately preserved with only minor synonymous wording variations."
+}
