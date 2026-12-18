@@ -1,0 +1,51 @@
+{
+  "version": "A",
+  "noise": "word02",
+  "seed": 42,
+  "results": {
+    "t1": {
+      "score": 1,
+      "meaning_preserved": false,
+      "names_ok": true,
+      "numbers_ok": false,
+      "negation_ok": true,
+      "invented": true,
+      "cosine_sim": 0.5564321279525757,
+      "levenshtein_sim": 0.6836158192090396,
+      "reason": "Heavily corrupted with random unrelated words replacing key technical terms and the number two."
+    },
+    "t2": {
+      "score": 1,
+      "meaning_preserved": false,
+      "names_ok": false,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": true,
+      "cosine_sim": 0.509125292301178,
+      "levenshtein_sim": 0.6246105919003115,
+      "reason": "Heavy word-level corruption replaced key terms and names (e.g., Dr. Nadia Lindholm -> Dr. Compass Dolphin, price index -> underwater keyboard, pension -> saxophone), breaking meaning while keeping numbers."
+    },
+    "t3": {
+      "score": 1,
+      "meaning_preserved": false,
+      "names_ok": true,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": true,
+      "cosine_sim": 0.5977388620376587,
+      "levenshtein_sim": 0.6586206896551724,
+      "reason": "Severe lexical corruption with many unrelated invented nouns (spaceship, octopus, dolphin, flamingo, harmonica, etc.) that destroy meaning and idioms."
+    },
+    "t4": {
+      "score": 1,
+      "meaning_preserved": false,
+      "names_ok": false,
+      "numbers_ok": false,
+      "negation_ok": true,
+      "invented": true,
+      "cosine_sim": 0.5821332335472107,
+      "levenshtein_sim": 0.6586270871985158,
+      "reason": "Names, date month, and core meaning are corrupted with many hallucinated unrelated words despite preserved numeric digits and negations."
+    }
+  }
+}

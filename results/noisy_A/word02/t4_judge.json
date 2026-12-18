@@ -1,0 +1,1 @@
+{"score": 1, "meaning_preserved": false, "names_ok": false, "numbers_ok": false, "negation_ok": true, "invented": true, "cosine_sim": 0.5821332335472107, "levenshtein_sim": 0.6586270871985158, "reason": "Names, date month, and core meaning are corrupted with many hallucinated unrelated words despite preserved numeric digits and negations."}
