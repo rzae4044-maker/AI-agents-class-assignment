@@ -1,0 +1,51 @@
+{
+  "version": "A",
+  "noise": "char04",
+  "seed": 42,
+  "results": {
+    "t1": {
+      "score": 4,
+      "meaning_preserved": true,
+      "names_ok": true,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": false,
+      "cosine_sim": 0.9728512167930603,
+      "levenshtein_sim": 0.8724035608308606,
+      "reason": "Core meaning, names, numbers, and negations are preserved, with minor technical shifts ('variance estimators' to 'affine estimators' and 'uniform coverage' to 'accurate coverage')."
+    },
+    "t2": {
+      "score": 4,
+      "meaning_preserved": true,
+      "names_ok": false,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": false,
+      "cosine_sim": 0.9611329436302185,
+      "levenshtein_sim": 0.7880910683012259,
+      "reason": "Meaning, numbers, and dates are preserved, but Dr. Nadia Lindholm was corrupted to Dr. Nadia Lihado (and Office became Bureau)."
+    },
+    "t3": {
+      "score": 5,
+      "meaning_preserved": true,
+      "names_ok": true,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": false,
+      "cosine_sim": 0.8856840133666992,
+      "levenshtein_sim": 0.7734375,
+      "reason": "Core meaning, idioms, and negations are preserved with only minor paraphrasing (e.g., 'fancy regression' to 'sophisticated models')."
+    },
+    "t4": {
+      "score": 3,
+      "meaning_preserved": true,
+      "names_ok": false,
+      "numbers_ok": true,
+      "negation_ok": true,
+      "invented": false,
+      "cosine_sim": 0.913902997970581,
+      "levenshtein_sim": 0.7945492662473794,
+      "reason": "Core findings, dates, numbers, and negations are preserved, but proper names were corrupted (Martin Castellano -> Katie Stwilzmo, Claire -> Peliar, Veridian -> Veritas) and 'technical audit' became 'final audit'."
+    }
+  }
+}

@@ -143,3 +143,13 @@ Using the pre-generated noisy inputs runs\noisy\t1_char02.txt..t4_char02.txt (se
 - In a separate clean context using versions\judge.md, judge each FINAL English output against its clean original texts\tN.txt (running uv run judge_tools.py ORIGINAL FINAL and returning ONLY JSON).
 - Save all intermediate outputs and judge JSONs under results\noisy_A\char02\, and print a concise summary table.
 ~~~
+
+## Step 9b-A-char04 (2026-12-18 11:11:53)
+
+~~~text
+Do NOT run any preliminary test commands. Start immediately.
+Using the pre-generated noisy inputs runs\noisy\t1_char04.txt..t4_char04.txt (seed 42, matching clean originals texts\t1.txt..t4.txt):
+- Run a blind translation loop for each item in clean, separate contexts per hop (EN -> FR -> HE -> EN) using ONLY versions\A\translator-fr.md, translator-he.md, and translator-en.md. Never pass the original or noisy English text to FR->HE or HE->EN.
+- In a separate clean context using versions\judge.md, judge each FINAL English output against its clean original texts\tN.txt (running uv run judge_tools.py ORIGINAL FINAL and returning ONLY JSON).
+- Save all intermediate outputs, judge JSONs, and a summary.json under results\noisy_A\char04\, and print a concise summary table.
+~~~
