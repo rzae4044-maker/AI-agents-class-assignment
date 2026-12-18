@@ -1,0 +1,11 @@
+{
+  "score": 1,
+  "meaning_preserved": false,
+  "names_ok": false,
+  "numbers_ok": false,
+  "negation_ok": false,
+  "invented": true,
+  "cosine_sim": 0.42992910742759705,
+  "levenshtein_sim": 0.573076923076923,
+  "reason": "Severely corrupted with unrelated words; mangled names, date ('Carousel 19'), and dropped 'never' before 'exceeded 3 percent'."
+}

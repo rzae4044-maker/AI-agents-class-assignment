@@ -1,0 +1,11 @@
+{
+  "score": 1,
+  "meaning_preserved": false,
+  "names_ok": true,
+  "numbers_ok": false,
+  "negation_ok": false,
+  "invented": true,
+  "cosine_sim": 0.4265461564064026,
+  "levenshtein_sim": 0.5826330532212884,
+  "reason": "Heavy random word substitution destroys meaning, drops the negation 'without' and the number 'two', and injects many unrelated words."
+}

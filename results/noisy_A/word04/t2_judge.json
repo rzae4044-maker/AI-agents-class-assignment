@@ -1,0 +1,11 @@
+{
+  "score": 1,
+  "meaning_preserved": false,
+  "names_ok": false,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": true,
+  "cosine_sim": 0.1951322853565216,
+  "levenshtein_sim": 0.5435745937961596,
+  "reason": "Extensive random word substitutions destroy meaning and erase Clearwater Statistical Office and Dr. Nadia Lindholm."
+}

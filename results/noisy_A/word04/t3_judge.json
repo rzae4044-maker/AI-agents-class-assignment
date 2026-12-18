@@ -1,0 +1,11 @@
+{
+  "score": 1,
+  "meaning_preserved": false,
+  "names_ok": true,
+  "numbers_ok": false,
+  "negation_ok": true,
+  "invented": true,
+  "cosine_sim": 0.4776156544685364,
+  "levenshtein_sim": 0.5098360655737705,
+  "reason": "Heavy noisy word substitutions (e.g., saxophone, hedgehog, crepe, telescope, trampoline) replace key statistical terms and the number 'two', destroying the meaning."
+}
