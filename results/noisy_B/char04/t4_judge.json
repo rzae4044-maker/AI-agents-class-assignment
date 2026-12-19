@@ -1,0 +1,11 @@
+{
+  "score": 2,
+  "meaning_preserved": false,
+  "names_ok": false,
+  "numbers_ok": false,
+  "negation_ok": true,
+  "invented": true,
+  "cosine_sim": 0.842317521572113,
+  "levenshtein_sim": 0.8301886792452831,
+  "reason": "All proper names are garbled, 'technical audit' changed to 'ethical audit', and 'median sample size error never exceeded 3 percent' became 'median sample size never exceeded 3 patients'."
+}

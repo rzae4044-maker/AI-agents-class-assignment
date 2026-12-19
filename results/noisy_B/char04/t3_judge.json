@@ -1,0 +1,11 @@
+{
+  "score": 4,
+  "meaning_preserved": true,
+  "names_ok": true,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": false,
+  "cosine_sim": 0.7656782865524292,
+  "levenshtein_sim": 0.6559356136820926,
+  "reason": "Core meaning, idioms, and negations are well preserved, with minor wording shifts such as 'fancy regression' to 'sophisticated methods' and 'sneaky outlier' to 'tiny outlier'."
+}

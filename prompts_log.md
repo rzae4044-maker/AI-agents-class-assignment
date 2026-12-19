@@ -163,3 +163,59 @@ Using the pre-generated noisy inputs runs\noisy\t1_word02.txt..t4_word02.txt (se
 - In a separate clean context using versions\judge.md, judge each FINAL English output against its clean original texts\tN.txt (running uv run judge_tools.py ORIGINAL FINAL and returning ONLY JSON).
 - Save all intermediate outputs, judge JSONs, and a summary.json under results\noisy_A\word02\, and print a concise summary table.
 ~~~
+
+## auth-check (2026-12-18 12:10:40)
+
+~~~text
+Reply with OK only. Do not modify any files.
+~~~
+
+## Step 9b-A-word02-resume (2026-12-18 12:10:57)
+
+~~~text
+Do NOT run any preliminary test commands. Start immediately.
+Resume ONLY the missing files under results\noisy_A\word02\ without overwriting existing t1_fr.txt..t4_fr.txt, t1_he.txt..t4_he.txt, t1_en.txt, or t2_en.txt:
+1. Run HE -> EN in a clean subagent context using versions\A\translator-en.md for t3_he.txt -> t3_en.txt and t4_he.txt -> t4_en.txt (never pass original or noisy English).
+2. In separate clean contexts using versions\judge.md, run uv run judge_tools.py texts\tN.txt results\noisy_A\word02\tN_en.txt for t1..t4 and save t1_judge.json..t4_judge.json.
+3. Write results\noisy_A\word02\summary.json and print a concise summary table.
+~~~
+
+## Step 9b-A-word04 (2026-12-18 12:39:20)
+
+~~~text
+Do NOT run any preliminary test commands. Start immediately.
+Using the pre-generated noisy inputs runs\noisy\t1_word04.txt..t4_word04.txt (seed 42, matching clean originals texts\t1.txt..t4.txt):
+- Run a blind translation loop for each item in clean, separate contexts per hop (EN -> FR -> HE -> EN) using ONLY versions\A\translator-fr.md, translator-he.md, and translator-en.md. Never pass the original or noisy English text to FR->HE or HE->EN.
+- In a separate clean context using versions\judge.md, judge each FINAL English output against its clean original texts\tN.txt (running uv run judge_tools.py ORIGINAL FINAL and returning ONLY JSON).
+- Save all intermediate outputs, judge JSONs, and a summary.json under results\noisy_A\word04\, and print a concise summary table.
+~~~
+
+## Step 9b-B-char02 (2026-12-18 12:52:11)
+
+~~~text
+Do NOT run any preliminary test commands. Start immediately.
+Using the pre-generated noisy inputs runs\noisy\t1_char02.txt..t4_char02.txt (seed 42, matching clean originals texts\t1.txt..t4.txt):
+- Run a blind translation loop for each item in clean, separate contexts per hop (EN -> FR -> HE -> EN) using ONLY versions\B\translator-fr.md, translator-he.md, and translator-en.md. Never pass the original or noisy English text to FR->HE or HE->EN.
+- In a separate clean context using versions\judge.md, judge each FINAL English output against its clean original texts\tN.txt (running uv run judge_tools.py ORIGINAL FINAL and returning ONLY JSON).
+- Save all intermediate outputs, judge JSONs, and a summary.json under results\noisy_B\char02\, and print a concise summary table.
+~~~
+
+## Step 9b-B-char04 (2026-12-18 12:59:17)
+
+~~~text
+Do NOT run any preliminary test commands. Start immediately.
+Using the pre-generated noisy inputs runs\noisy\t1_char04.txt..t4_char04.txt (seed 42, matching clean originals texts\t1.txt..t4.txt):
+- Run a blind translation loop for each item in clean, separate contexts per hop (EN -> FR -> HE -> EN) using ONLY versions\B\translator-fr.md, translator-he.md, and translator-en.md. Never pass the original or noisy English text to FR->HE or HE->EN.
+- In a separate clean context using versions\judge.md, judge each FINAL English output against its clean original texts\tN.txt (running uv run judge_tools.py ORIGINAL FINAL and returning ONLY JSON).
+- Save all intermediate outputs, judge JSONs, and a summary.json under results\noisy_B\char04\, and print a concise summary table.
+~~~
+
+## Step 9b-B-char04-t1t2 (2026-12-18 13:43:32)
+
+~~~text
+Do NOT run any preliminary test commands. Start immediately.
+Under results\noisy_B\char04\, complete ONLY t1 and t2 (keep any non-empty existing files):
+- Blind EN -> FR -> HE -> EN using runs\noisy\t1_char04.txt, t2_char04.txt and versions\B\translator-*.md in clean separate contexts per hop.
+- Judge each final EN against texts\t1.txt and texts\t2.txt using versions\judge.md (uv run judge_tools.py ORIGINAL FINAL).
+- Save all intermediate files and t1_judge.json, t2_judge.json.
+~~~

@@ -1,0 +1,11 @@
+{
+  "score": 4,
+  "meaning_preserved": true,
+  "names_ok": false,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": false,
+  "cosine_sim": 0.9771034717559814,
+  "levenshtein_sim": 0.8931698774080561,
+  "reason": "Meaning, numbers, and dates are preserved, but Dr. Nadia Lindholm is corrupted to Dr. Ndua Lihadu."
+}
