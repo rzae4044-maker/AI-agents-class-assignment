@@ -1,0 +1,11 @@
+{
+  "score": 2,
+  "meaning_preserved": false,
+  "names_ok": true,
+  "numbers_ok": false,
+  "negation_ok": false,
+  "invented": true,
+  "cosine_sim": 0.3782846927642822,
+  "levenshtein_sim": 0.5724043715846995,
+  "reason": "Noise words (flamingo, saxophone, etc.) invented throughout; 'nonparametric bootstrap', 'functional', 'robust', 'without imposing strict assumptions' negation and 'two percentage points' lost; Huber, Monte Carlo, 95 and 14 kept."
+}

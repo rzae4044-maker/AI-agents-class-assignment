@@ -1,0 +1,11 @@
+{
+  "score": 1,
+  "meaning_preserved": false,
+  "names_ok": false,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": true,
+  "cosine_sim": 0.16611787676811218,
+  "levenshtein_sim": 0.5736196319018405,
+  "reason": "Noise words replace core content: Clearwater Statistical Office and Dr. Nadia Lindholm lost, replace became freeze, bias reduction and pension adjustments lost; only 0.4, 18, Monday survive."
+}

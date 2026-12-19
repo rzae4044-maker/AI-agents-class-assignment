@@ -1,0 +1,11 @@
+{
+  "score": 2,
+  "meaning_preserved": false,
+  "names_ok": true,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": true,
+  "cosine_sim": 0.47467249631881714,
+  "levenshtein_sim": 0.5167999999999999,
+  "reason": "Noise words (saxophone, hedgehog, carp, windmill, etc.) carried through, garbling most idioms (raw data, cut their teeth, plotting distributions, variance, salt, correlation, eye to eye); only skeleton like regression, outlier, wrench, never ends survives."
+}

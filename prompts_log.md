@@ -227,3 +227,11 @@ Work inside C:\Users\rzae4\AI-Course\Evals.
 Under results\noisy_B\word02\, complete t1..t4 using runs\noisy\t1_word02.txt..t4_word02.txt and versions\B\translator-*.md in clean, separate contexts per hop (EN->FR->HE->EN; never leak English into FR->HE or HE->EN).
 Judge each final EN against texts\tN.txt using versions\judge.md (running uv run judge_tools.py ORIGINAL FINAL), save all hop files, t1_judge.json..t4_judge.json, and summary.json, then print a concise table.
 ~~~
+
+## Step 9b-B-word04 (2026-12-19 11:28:05)
+
+~~~text
+Work inside C:\Users\rzae4\AI-Course\Evals.
+Under results\noisy_B\word04\, complete t1..t4 using runs\noisy\t1_word04.txt..t4_word04.txt and versions\B\translator-*.md in clean, separate contexts per hop (EN->FR->HE->EN; never leak English into FR->HE or HE->EN).
+Judge each final EN against texts\tN.txt using versions\judge.md (running uv run judge_tools.py ORIGINAL FINAL), save all hop files, t1_judge.json..t4_judge.json, and summary.json matching the existing summary.json format, then print a concise table.
+~~~

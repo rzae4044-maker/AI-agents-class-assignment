@@ -1,0 +1,11 @@
+{
+  "score": 1,
+  "meaning_preserved": false,
+  "names_ok": false,
+  "numbers_ok": false,
+  "negation_ok": false,
+  "invented": true,
+  "cosine_sim": 0.47329407930374146,
+  "levenshtein_sim": 0.564299424184261,
+  "reason": "Noise words make the text incoherent: Castellano->Dolphin, Claire->Flamingo, 'March' lost from date, 'never exceeded' negation lost, many nonsense words invented."
+}
