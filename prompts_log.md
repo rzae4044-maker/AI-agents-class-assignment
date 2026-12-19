@@ -255,3 +255,15 @@ Work inside C:\Users\rzae4\AI-Course\Evals.
 3. Write README.md summarizing the project, repo layout, commands to reproduce, and references to results\noise-A.png, results\ab.md, and any screenshots/plots present.
 4. Append this prompt to prompts_log.md (UTF-8) under the standing session rule without modifying earlier entries.
 ~~~
+
+## Step 12 (2026-12-19 11:46:53)
+
+~~~text
+Work inside C:\Users\rzae4\AI-Course\Evals.
+Review the entire repository for completeness, consistency, and rubric readiness:
+1. Verify all 10 run groups (A & B: clean, char02, char04, word02, word04) have all hop files, judge JSONs, and summary.json.
+2. Verify results\A.csv, results\B.csv, runs\log-A.jsonl, runs\log-B.jsonl, results\noise-A.png, and results\ab.md match the underlying run files (no missing rows, BOM/encoding bugs, or mismatched metrics).
+3. Check evals.md and README.md for broken links/paths, accuracy against the CSVs/ab.md, and clear reporting of pending items (results\human.csv, confusion.md/png, and the 10/90 audit).
+4. Run git status -s and report any remaining untracked/modified files (do not alter data or scripts).
+5. Append this prompt to prompts_log.md (UTF-8) under the standing session rule without modifying earlier entries.
+~~~
