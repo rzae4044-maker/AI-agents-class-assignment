@@ -235,3 +235,13 @@ Work inside C:\Users\rzae4\AI-Course\Evals.
 Under results\noisy_B\word04\, complete t1..t4 using runs\noisy\t1_word04.txt..t4_word04.txt and versions\B\translator-*.md in clean, separate contexts per hop (EN->FR->HE->EN; never leak English into FR->HE or HE->EN).
 Judge each final EN against texts\tN.txt using versions\judge.md (running uv run judge_tools.py ORIGINAL FINAL), save all hop files, t1_judge.json..t4_judge.json, and summary.json matching the existing summary.json format, then print a concise table.
 ~~~
+
+## Step 10 (2026-12-19 11:34:08)
+
+~~~text
+Work inside C:\Users\rzae4\AI-Course\Evals.
+1. Consolidate all Version A and Version B runs into results\A.csv, results\B.csv, runs\log-A.jsonl, and runs\log-B.jsonl (matching any existing schemas/headers in the repo).
+2. Check if results\human.csv already exists; if it does not, report what columns it needs without fabricating human ratings.
+3. Create and run plot.py (output results\noise-A.png), confusion.py (output confusion.md / confusion.png only if results\human.csv exists), and ab_test.py (output results\ab.md), using uv run where appropriate.
+4. Print a concise summary of all generated/updated files and key metrics, then append this prompt to prompts_log.md (UTF-8) under the standing session rule without modifying earlier entries.
+~~~
