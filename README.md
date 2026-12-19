@@ -6,7 +6,7 @@ An independent LLM judge scores each final English text against the original. Tw
 one line, B: explicit rules to keep names, numbers and negations) are compared on clean input and under character
 and word noise.
 
-Full write-up: **[evals.md](evals.md)**, covering the rubric, data, noise curve, A/B test, human audit and 10/90 audit.
+Full write-up: **[evals.md](evals.md)**, covering the rubric, data, noise curve, A/B test, human audit and 10/90 token/cost audit.
 
 ## Key results
 
@@ -16,7 +16,13 @@ Full write-up: **[evals.md](evals.md)**, covering the rubric, data, noise curve,
   **Word noise is not:** the score falls to 1.00 already at 20%, and cosine to 0.38 at 40%.
 - **A vs B** ([results/ab.md](results/ab.md), 20 paired runs): mean score 3.15 vs 3.35 (p = 0.29), cosine 0.757 vs
   0.737 (p = 0.048). The rubric flags are essentially equal. B's explicit rules gave no measurable gain in keeping facts.
-- **Human-vs-LLM audit: pending.** `results/human.csv` does not exist yet (see evals.md sections 5-6).
+- **Human-vs-LLM audit: ratings pending.** A blind 10-row sample is in `results/human.csv` (4 rows at 40% noise),
+  with `human_kept` still blank. [results/confusion.md](results/confusion.md) and
+  [results/confusion.png](results/confusion.png) currently report 0 of 10 rated, with no agreement numbers
+  (evals.md section 5).
+- **10/90 token/cost audit** ([results/cost_audit.md](results/cost_audit.md)): evaluation takes about 22-25% of spend,
+  not 10%, because there is one judge call per three translation calls. Judging a random ~33-40% of runs, or using a
+  cheaper judge model, would meet the target (evals.md section 6).
 
 ## Repo layout
 
@@ -30,7 +36,9 @@ judge_tools.py                Levenshtein + multilingual-embedding cosine simila
 consolidate.py                per-run files -> results/{A,B}.csv, runs/log-{A,B}.jsonl
 plot.py                       results/A.csv -> results/noise-A.png
 ab_test.py                    paired A/B test -> results/ab.md
-confusion.py                  judge vs human -> results/confusion.{md,png} (only if results/human.csv exists)
+make_human.py                 blind 10-row human sample -> results/human.csv + results/human_key.csv
+confusion.py                  judge vs human (via key) -> results/confusion.{md,png}
+cost_audit.py                 10/90 token/cost audit -> results/cost_audit.md
 runs/noisy/tN_{char,word}0{2,4}.txt   noisy inputs (seed 42)
 runs/t1-loop.md               early blind vs same-session comparison on t1
 runs/log-{A,B}.jsonl          one record per run: all hop texts + judge verdict
@@ -39,6 +47,10 @@ results/noisy_{A,B}/<cond>/   same, for cond = char02, char04, word02, word04
 results/{A,B}.csv             consolidated table, 20 rows per version
 results/ab.md                 A/B test report
 results/noise-A.png           Version A noise curve
+results/human.csv             blind human sample: id, original, final, human_kept (to be filled yes/no)
+results/human_key.csv         id -> run_id (for confusion.py; raters should not open it)
+results/confusion.{md,png}    judge vs human confusion matrix (pending until human_kept is filled)
+results/cost_audit.md         10/90 token/cost audit
 prompts_log.md                every prompt given to the agent, in order, with timestamps
 evals.md                      evaluation write-up
 ```
@@ -59,7 +71,9 @@ uv run judge_tools.py texts/t1.txt results/clean_A/t1_en.txt
 uv run consolidate.py
 uv run plot.py
 uv run ab_test.py
-uv run confusion.py          # skips until results/human.csv exists
+uv run cost_audit.py
+uv run make_human.py         # only if results/human.csv doesn't exist yet; it refuses to overwrite ratings
+uv run confusion.py          # reports pending until human_kept is filled with yes/no
 ```
 
 The translation hops and judge verdicts were produced by LLM agents (Claude Code subagents), one fresh context per
@@ -68,5 +82,7 @@ produces new translations, so the stored files in `results/` are the record of t
 
 ## Plots and screenshots
 
-- `results/noise-A.png`: Version A score, cosine and Levenshtein vs. noise level (the only image in the repo)
-- `results/confusion.png`: not generated yet; produced by `confusion.py` once `results/human.csv` exists
+- [results/noise-A.png](results/noise-A.png): Version A score, cosine and Levenshtein vs. noise level
+- [results/confusion.png](results/confusion.png): judge vs human confusion matrix. It currently shows the pending state
+  (0 of 10 rated, "-" in every cell) and fills in when `confusion.py` is re-run after rating.
+- No screenshots are in the repo; these two PNGs are its only images.

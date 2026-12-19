@@ -99,46 +99,55 @@ McNemar test for the rubric flags.
 - Limits: 4 texts, one translation and one judge run per cell, and the same texts recur across conditions. The p-values are
   indicative only, and the judge is itself an LLM (see sections 5 and 6).
 
-## 5. Human-vs-LLM audit status
+## 5. Human-vs-LLM audit (`make_human.py` -> `results/human.csv`, `confusion.py` -> `results/confusion.md`)
 
-**Pending: `results/human.csv` does not exist yet**, so `confusion.py` skips and `results/confusion.md` /
-`results/confusion.png` have not been produced. No human ratings have been invented.
+**Status: sample created, ratings pending (0 of 10 rated).** No human ratings have been invented.
 
-To complete it, a person rates runs in `results/human.csv` (UTF-8, header row):
+`make_human.py` draws a **blind** sample of 10 Version A runs from `results/A.csv`: 2 per condition (clean, char02,
+char04, word02, word04), texts drawn with `random.Random(42)`, rows shuffled. That gives **4 rows at 40% noise**
+(2 char04, 2 word04), 4 at 20% and 2 clean. By the judge's verdicts, 6 rows pass and 4 fail, so both FP and FN can occur.
 
-| column | values | |
+| file | columns | who sees it |
 |---|---|---|
-| `version` | A, B | required |
-| `condition` | clean, char02, char04, word02, word04 | required |
-| `text_id` | t1..t4 | required |
-| `human_meaning_preserved` | true / false | required |
-| `human_score` | 1-5 | optional |
-| `rater` | initials | optional |
+| `results/human.csv` | `id, original, final, human_kept` | the rater: no version, noise level or judge score |
+| `results/human_key.csv` | `id, run_id` | `confusion.py` only; raters should not open it |
 
-Then run `uv run confusion.py`. It joins on (version, condition, text_id) and writes a 2x2 confusion matrix for
-`meaning_preserved` (human vs judge), accuracy, Cohen's kappa, precision/recall, and, if `human_score` is given, a
-5x5 score agreement table. **FP** (judge says "preserved", human says not) is the costly error, because it would let a
-broken translation through.
+The rater reads each original/final pair and fills `human_kept` with `yes` (meaning kept) or `no`. Then
+`uv run confusion.py` joins each id via the key to `results/A.csv` and compares `human_kept` with the judge's
+`meaning_preserved`. It reports a 2x2 confusion matrix, accuracy and Cohen's kappa, with **FP** (judge kept a
+translation the human rejected) as the costly error.
 
-## 6. The 10/90 audit
+- [results/confusion.md](results/confusion.md): currently reports **pending, 0 of 10 rated**, an empty matrix, and no
+  agreement numbers. It lists each id's run and judge verdict, so the rater should not read it before rating.
+- [results/confusion.png](results/confusion.png): the same matrix, with "-" in every cell until ratings exist.
 
-Interpretation used here: the LLM judge rates 100% of runs, and **humans independently re-rate a random 10%**. If
-judge and human agree on that sample, the remaining 90% of LLM verdicts are trusted; if they disagree, the judge prompt
-is revised and the runs re-judged.
+![Judge vs human confusion matrix (pending)](results/confusion.png)
 
-- Population: 40 judged runs, so 10% = **4 runs**.
-- Sample: stratified by version (2 from A, 2 from B), `random.Random(42)`, drawn from `results/A.csv` then `results/B.csv`:
+Re-run `uv run confusion.py` after rating; partial ratings work too (blank rows are counted as pending).
 
-  | run_id | judge score | judge meaning_preserved | judge negation_ok |
-  |---|---|---|---|
-  | A/clean/t1 | 5 | true | true |
-  | A/clean/t4 | 5 | true | true |
-  | B/char02/t4 | 4 | true | true |
-  | B/char04/t1 | 4 | true | true |
+## 6. The 10/90 token/cost audit (`cost_audit.py` -> `results/cost_audit.md`)
 
-  To reproduce: `python -c "import random,csv; rng=random.Random(42); [print(sorted(rng.sample([r['run_id'] for r in csv.DictReader(open(f'results/{v}.csv',encoding='utf-8'))],2))) for v in 'AB']"`
+Question: does evaluation (the LLM judge) stay near **10%** of total spend, with **90%** going to production (the three
+translation hops)? No token counts were logged, so [results/cost_audit.md](results/cost_audit.md) estimates them in two ways:
 
-- **Status: pending.** These 4 rows are the first entries to put in `results/human.csv`.
-- Caveat: by chance all 4 sampled runs are judge *passes*. They can reveal false positives (the costly error) but not
-  false negatives. A stronger audit would add the judge's `negation_ok = false` runs (A and B word04/t1 and word04/t4)
-  as targeted checks, beyond the random 10%.
+1. **Payload:** the text each call reads and writes, taken from the files `results/A.csv` and `results/B.csv` point to.
+   Tokens are estimated as UTF-8 bytes / 4 and priced at Claude Opus 5.5 list rates ($4 / $20 per MTok in / out).
+2. **Measured:** per-call totals that Claude Code reported for 32 subagent calls (noisy_B word02/word04: 24 hops,
+   8 judges). These totals include the fixed agent context that each call carries.
+
+| view | translation (3 hops) | judge | judge share |
+|---|---|---|---|
+| payload, A (20 runs) | 22,141 tok, $0.257 | 10,846 tok, $0.072 | 21.8% of $ |
+| payload, B (20 runs) | 27,334 tok, $0.276 | 11,110 tok, $0.077 | 21.8% of $ |
+| measured, per run | 89,414 tok (3 x 29,805) | 30,552 tok | 25.5% of tokens |
+
+- **The 10/90 target is not met: evaluation takes about 22-25% of spend**, because every run gets one judge call
+  per three translation calls. In the measured view, the fixed agent context (about 30k tokens per call) dominates the
+  short texts, so all calls cost about the same.
+- Version B's longer prompts add about 5k payload input tokens over 20 runs (+7.5% translation cost). That is small
+  next to the per-call fixed context.
+- Whole project (40 runs, measured): about 4.8 M tokens, roughly $1 to $19 depending on how much was cache reads.
+  The input/output/cache split was not reported.
+- **How to reach 10/90:** judge a random ~33-40% of runs instead of all of them, or run the judge on a cheaper model
+  (Claude Haiku 5.5 is 40x cheaper per token than Opus 5.5). Either way, the human audit (section 5) is what shows that
+  the judge's verdicts can be trusted on the runs it doesn't see.

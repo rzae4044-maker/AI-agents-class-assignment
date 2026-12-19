@@ -267,3 +267,13 @@ Review the entire repository for completeness, consistency, and rubric readiness
 4. Run git status -s and report any remaining untracked/modified files (do not alter data or scripts).
 5. Append this prompt to prompts_log.md (UTF-8) under the standing session rule without modifying earlier entries.
 ~~~
+
+## Step 13 (2026-12-19 12:02:02)
+
+~~~text
+Work inside C:\Users\rzae4\AI-Course\Evals.
+1. Check results\A.csv and runs\log-A.jsonl, then create results\human.csv with 10 blind rows (mix of noise levels, including at least 4 rows from 40% noise) with columns: id, original, final, human_kept (leave human_kept blank or fill yes/no if I ask you to draft—do not include judge scores).
+2. Run uv run confusion.py so results\confusion.md and results\confusion.png exist.
+3. Update evals.md (including the 10/90 token/cost audit from results\A.csv and results\B.csv) and README.md to link results\confusion.md and results\confusion.png.
+4. Append this prompt to prompts_log.md (UTF-8) under the standing session rule without modifying earlier entries.
+~~~
