@@ -1,0 +1,11 @@
+{
+  "score": 2,
+  "meaning_preserved": false,
+  "names_ok": false,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": true,
+  "cosine_sim": 0.5138739347457886,
+  "levenshtein_sim": 0.7065390749601276,
+  "reason": "Numbers (Monday, 0.4, 18) kept and no negation lost, but name Nadia Lindholm became 'Compass Dolphin', key verbs/nouns (announced, price index, pension) replaced by invented nonsense words (spaceship, octopus, flamingo, saxophone), garbling meaning."
+}

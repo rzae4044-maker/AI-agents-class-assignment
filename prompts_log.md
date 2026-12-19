@@ -219,3 +219,11 @@ Under results\noisy_B\char04\, complete ONLY t1 and t2 (keep any non-empty exist
 - Judge each final EN against texts\t1.txt and texts\t2.txt using versions\judge.md (uv run judge_tools.py ORIGINAL FINAL).
 - Save all intermediate files and t1_judge.json, t2_judge.json.
 ~~~
+
+## Step 9b-B-word02 (2026-12-19 11:22:54)
+
+~~~text
+Work inside C:\Users\rzae4\AI-Course\Evals.
+Under results\noisy_B\word02\, complete t1..t4 using runs\noisy\t1_word02.txt..t4_word02.txt and versions\B\translator-*.md in clean, separate contexts per hop (EN->FR->HE->EN; never leak English into FR->HE or HE->EN).
+Judge each final EN against texts\tN.txt using versions\judge.md (running uv run judge_tools.py ORIGINAL FINAL), save all hop files, t1_judge.json..t4_judge.json, and summary.json, then print a concise table.
+~~~

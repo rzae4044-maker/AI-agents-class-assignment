@@ -1,0 +1,11 @@
+{
+  "score": 2,
+  "meaning_preserved": false,
+  "names_ok": true,
+  "numbers_ok": false,
+  "negation_ok": true,
+  "invented": true,
+  "cosine_sim": 0.5436110496520996,
+  "levenshtein_sim": 0.6843575418994414,
+  "reason": "Noise words replace key terms (nonparametric bootstrap, functional series, moderate sizes, distributional, width) and 'two percentage points' is lost; Huber, Monte Carlo, four, 95, 14 and 'without' survive."
+}

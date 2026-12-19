@@ -1,0 +1,11 @@
+{
+  "score": 2,
+  "meaning_preserved": false,
+  "names_ok": false,
+  "numbers_ok": false,
+  "negation_ok": true,
+  "invented": true,
+  "cosine_sim": 0.5839022994041443,
+  "levenshtein_sim": 0.7211538461538461,
+  "reason": "Month lost (March->backpack), names Castellano/Claire replaced, key terms (clinical, protocols, detect, randomization, cohort) replaced by noise words; numbers 640/27/3 and 'did not'/'never' survive but core meaning is garbled."
+}

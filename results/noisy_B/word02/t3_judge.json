@@ -1,0 +1,11 @@
+{
+  "score": 2,
+  "meaning_preserved": false,
+  "names_ok": true,
+  "numbers_ok": true,
+  "negation_ok": true,
+  "invented": true,
+  "cosine_sim": 0.5641674995422363,
+  "levenshtein_sim": 0.625212947189097,
+  "reason": "Noise words (waterfall, spaceship, octopus, flamingo, banana, harmonica, etc.) replace key phrases, so the first two sentences and the ending idiom are unintelligible; the outlier sentence and 'never ends well' survive."
+}
