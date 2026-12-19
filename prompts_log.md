@@ -245,3 +245,13 @@ Work inside C:\Users\rzae4\AI-Course\Evals.
 3. Create and run plot.py (output results\noise-A.png), confusion.py (output confusion.md / confusion.png only if results\human.csv exists), and ab_test.py (output results\ab.md), using uv run where appropriate.
 4. Print a concise summary of all generated/updated files and key metrics, then append this prompt to prompts_log.md (UTF-8) under the standing session rule without modifying earlier entries.
 ~~~
+
+## Step 11 (2026-12-19 11:39:23)
+
+~~~text
+Work inside C:\Users\rzae4\AI-Course\Evals.
+1. Read results\A.csv, results\B.csv, results\ab.md, and prompts_log.md, and check whether results\human.csv, confusion.md, or confusion.png exist.
+2. Write evals.md covering the rubric, data collection & consolidation (consolidate.py), Version A noise curve (plot.py / results\noise-A.png), A/B comparison (ab_test.py / results\ab.md), human-vs-LLM audit status (noting if results\human.csv is pending), and the 10/90 audit.
+3. Write README.md summarizing the project, repo layout, commands to reproduce, and references to results\noise-A.png, results\ab.md, and any screenshots/plots present.
+4. Append this prompt to prompts_log.md (UTF-8) under the standing session rule without modifying earlier entries.
+~~~
